@@ -1,4 +1,4 @@
-
+Electronic commerce or internet commerce, popularly known as eCommerce, is the buying and selling of products or services online. It also refers to the transferring of money and data to fulfill the said transactions. Although the term eCommerce mainly refers to the sale of tangible products online, it also covers any transaction made through the internet.
 
 Benefits of Ecommerce
 
@@ -20,7 +20,7 @@ Unlike in physical stores, customers will not have their privacy invaded by othe
 
 5. Processing a Huge Number of Orders is Manageable
 
-Long queues don’t exist in ecommerce and online shopping sites are fully capable of processing hundreds and even thousands of orders at the same time.
+Long queues don’t exist in eCommerce and online shopping sites are fully capable of processing hundreds and even thousands of orders at the same time.
 
 6. Time and Money-saving Shopping Experience
 
