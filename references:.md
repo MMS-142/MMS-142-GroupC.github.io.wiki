@@ -1,1 +1,1 @@
-put all the resources here with proper citation (we will be using APA style)
+Source: Durantin, Arnaud; Fanmuy, Gauthier; Miet, Ségolène; Pegon, Valérie (1 January 2017). Disruptive Innovation in Complex Systems. Complex Systems Design & Management. pp. 41–56.
